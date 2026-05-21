@@ -1,0 +1,2 @@
+[console_scripts]
+loto-harness = loto_harness_lab.cli:app

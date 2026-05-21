@@ -1,0 +1,51 @@
+policy:
+  default_network: disabled
+  dry_run_default: true
+  require_approval_for:
+    - destructive_shell
+    - db_write
+    - package_install
+    - network_access
+    - git_rewrite
+    - target_project_write
+  allow_shell_commands:
+    - python
+    - python3
+    - uv
+    - pytest
+    - ruff
+    - mypy
+    - git
+    - grep
+    - find
+    - sed
+    - awk
+    - cat
+    - ls
+    - pwd
+    - test
+    - mkdir
+    - touch
+    - streamlit
+    - playwright
+    - ollama
+    - codex
+  deny_command_patterns:
+    - "rm -rf /"
+    - "rm -rf /mnt/e/env/fc/loto_forecast_project"
+    - "git reset --hard"
+    - "git clean -fdx"
+    - "docker system prune"
+    - ":(){ :|:& };:"
+  deny_sql_patterns:
+    - "DROP DATABASE"
+    - "DROP SCHEMA"
+    - "DROP TABLE"
+    - "TRUNCATE"
+    - "DELETE FROM .*;"
+    - "UPDATE .* SET .*;"
+  secret_patterns:
+    - "(?i)api[_-]?key\\s*[=:]\\s*['\"]?[^'\"\\s]+"
+    - "(?i)password\\s*[=:]\\s*['\"]?[^'\"\\s]+"
+    - "(?i)secret\\s*[=:]\\s*['\"]?[^'\"\\s]+"
+    - "(?i)token\\s*[=:]\\s*['\"]?[^'\"\\s]+"

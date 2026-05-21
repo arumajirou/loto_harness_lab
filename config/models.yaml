@@ -1,0 +1,30 @@
+ollama:
+  base_url: http://localhost:11434/v1
+  timeout_seconds: 180
+  default_temperature: 0.1
+  default_max_tokens: 2048
+  profiles:
+    fast_baseline:
+      description: 軽量確認、JSON形式確認、簡易レビュー
+      models:
+        - qwen3:latest
+        - gpt-oss:20b
+        - hf.co/mradermacher/MOOSE-Star-R1D-7B-GGUF:Q6_K
+    strong_local:
+      description: 実装レビュー、失敗分析、設計レビュー
+      models:
+        - qwen3-coder:30b
+        - devstral:24b
+        - gemma4:31b
+        - deepseek-coder:33b
+    heavy_reasoning:
+      description: 長文設計、複雑な解析、重要判断
+      models:
+        - gpt-oss:120b
+        - qwen3:30b-thinking
+        - qwen3.6:35b
+codex:
+  command: codex
+  sandbox: workspace-write
+  approval: on-request
+  default_timeout_seconds: 1800

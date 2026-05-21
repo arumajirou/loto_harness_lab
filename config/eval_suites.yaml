@@ -1,0 +1,25 @@
+eval_suites:
+  smoke:
+    description: 5分以内の最小確認
+    checks:
+      - inventory
+      - safety_scan
+      - python_import
+  standard:
+    description: 開発改修後の標準確認
+    checks:
+      - inventory
+      - safety_scan
+      - ruff
+      - mypy
+      - pytest_targeted
+  full:
+    description: リリース前確認
+    checks:
+      - inventory
+      - safety_scan
+      - ruff
+      - mypy
+      - pytest_full
+      - streamlit_apptest
+      - playwright

@@ -1,0 +1,23 @@
+context_budget:
+  default_max_chars: 60000
+  file_max_chars: 12000
+  include_git_diff: true
+  include_recent_logs: true
+  include_test_failures: true
+  priority_patterns:
+    - AGENTS.md
+    - README.md
+    - pyproject.toml
+    - src/**/*.py
+    - tests/**/*.py
+    - sql/**/*.sql
+  exclude_patterns:
+    - .git/**
+    - .venv/**
+    - node_modules/**
+    - .mypy_cache/**
+    - .pytest_cache/**
+    - __pycache__/**
+    - runs/**
+    - logs/**
+    - reports/**

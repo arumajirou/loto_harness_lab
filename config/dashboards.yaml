@@ -1,0 +1,12 @@
+dashboards:
+  default_port: 8520
+  host: 0.0.0.0
+  pages:
+    - runs
+    - traces
+    - models
+    - forecast_accuracy
+    - prompt_context_lab
+    - code_quality
+    - research
+    - reports

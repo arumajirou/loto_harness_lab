@@ -1,0 +1,23 @@
+metrics:
+  agent_behavior:
+    - instruction_adherence_score
+    - tool_success_rate
+    - retry_count
+    - context_relevance_score
+    - output_schema_valid_rate
+  code_quality:
+    - ruff_error_count
+    - mypy_error_count
+    - pytest_pass_rate
+    - coverage_percent
+  forecast_accuracy:
+    - mae
+    - rmse
+    - smape
+    - hit_rate
+    - coverage90
+  operations:
+    - duration_seconds
+    - command_count
+    - failed_command_count
+    - blocked_command_count

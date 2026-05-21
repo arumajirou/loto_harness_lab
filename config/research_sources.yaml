@@ -1,0 +1,14 @@
+research_sources:
+  official_docs:
+    - https://developers.openai.com/codex/guides/agents-md
+    - https://developers.openai.com/codex/skills
+    - https://docs.ollama.com/api/openai-compatibility
+    - https://mlflow.org/docs/latest/
+    - https://docs.streamlit.io/develop/api-reference/app-testing/st.testing.v1.apptest
+    - https://playwright.dev/docs/trace-viewer-intro
+  topics:
+    - harness engineering
+    - context engineering
+    - prompt engineering
+    - agent observability
+    - time series forecasting evaluation

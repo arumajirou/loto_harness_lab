@@ -1,0 +1,22 @@
+lab:
+  name: loto_harness_lab
+  version: 0.1.0
+  base_dir: /mnt/e/env/fc
+  lab_dir: /mnt/e/env/fc/loto_harness_lab
+  target_project: /mnt/e/env/fc/loto_forecast_project
+  timezone: Asia/Tokyo
+  default_run_profile: smoke
+
+storage:
+  runs_dir: /mnt/e/env/fc/loto_harness_lab/runs
+  logs_dir: /mnt/e/env/fc/loto_harness_lab/logs
+  reports_dir: /mnt/e/env/fc/loto_harness_lab/reports
+  mlruns_dir: /mnt/e/env/fc/loto_harness_lab/mlruns
+  quarantine_dir: /mnt/e/env/fc/loto_harness_lab/quarantine
+
+orchestration:
+  save_prompt: true
+  save_context: true
+  save_stdout_stderr: true
+  redact_secrets: true
+  fail_fast: false

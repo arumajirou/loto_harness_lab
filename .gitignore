@@ -1,0 +1,38 @@
+
+# local env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+secrets/
+.secret/
+
+# Python / uv / node
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+node_modules/
+
+# generated artifacts / logs
+artifacts/
+logs/
+outputs/
+reports/
+traces/
+upload_packages/
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.~lock.*

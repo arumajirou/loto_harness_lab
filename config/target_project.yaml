@@ -1,0 +1,20 @@
+target_project:
+  path: /mnt/e/env/fc/loto_forecast_project
+  package_name: loto_forecast
+  src_dir: src
+  tests_dir: tests
+  docs_dir: docs
+  streamlit_dashboard: src/loto_forecast/api/streamlit/operations_dashboard.py
+  default_python: .venv/bin/python
+  db:
+    host: 127.0.0.1
+    port: 5432
+    database: loto
+    user: loto
+    password_env: DB_PASSWORD
+  important_paths:
+    - src/loto_forecast/api/streamlit/operations_dashboard.py
+    - src/loto_forecast/orchestration
+    - src/loto_forecast/nf
+    - tests
+    - sql

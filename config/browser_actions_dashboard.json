@@ -1,0 +1,33 @@
+[
+  {
+    "type": "goto",
+    "wait_until": "networkidle",
+    "full_page": true
+  },
+  {
+    "type": "wait",
+    "ms": 1000,
+    "capture": false
+  },
+  {
+    "type": "screenshot",
+    "name": "dashboard_initial",
+    "full_page": true
+  },
+  {
+    "type": "scroll",
+    "y": 900,
+    "name": "dashboard_scroll_1",
+    "full_page": true
+  },
+  {
+    "type": "wait",
+    "ms": 500,
+    "capture": false
+  },
+  {
+    "type": "screenshot",
+    "name": "dashboard_after_scroll",
+    "full_page": true
+  }
+]

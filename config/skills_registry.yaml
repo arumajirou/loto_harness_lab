@@ -1,0 +1,16 @@
+skills:
+  - name: loto-code-review
+    path: .agents/skills/loto-code-review/SKILL.md
+    risk: low
+  - name: loto-forecast-analysis
+    path: .agents/skills/loto-forecast-analysis/SKILL.md
+    risk: low
+  - name: loto-db-safety
+    path: .agents/skills/loto-db-safety/SKILL.md
+    risk: medium
+  - name: loto-streamlit-ui-test
+    path: .agents/skills/loto-streamlit-ui-test/SKILL.md
+    risk: low
+  - name: loto-research-report
+    path: .agents/skills/loto-research-report/SKILL.md
+    risk: low

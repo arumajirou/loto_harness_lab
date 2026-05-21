@@ -1,0 +1,10 @@
+{
+  "error": "Playwright がインストールされていません。\n次を実行してください: uv sync --extra browser && uv run playwright install chromium\nUbuntu/WSLで依存が不足する場合: uv run playwright install-deps chromium",
+  "diagnostics": {
+    "playwright_python_available": false,
+    "playwright_cli": "/home/az/.local/bin/uv",
+    "chromium_install_hint": "uv sync --extra browser && uv run playwright install chromium",
+    "linux_deps_hint": "uv run playwright install-deps chromium",
+    "error": "Playwright がインストールされていません。\n次を実行してください: uv sync --extra browser && uv run playwright install chromium\nUbuntu/WSLで依存が不足する場合: uv run playwright install-deps chromium"
+  }
+}
